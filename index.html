@@ -1,25 +1,368 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task Manager</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aslam A | Full Stack Developer & Software Engineer</title>
+  <!-- Premium Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome & Devicon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
 
-    <div class="container">
-        <h1>My Task Manager</h1>
+  <!-- Page Load Intro Animation -->
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ring">
+        <i class="fas fa-brain"></i>
+      </div>
+      <div class="loader-brand">ASLAM<span>.A</span></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
 
-        <div class="task-input">
-            <input type="text" id="taskInput" placeholder="Enter your task">
-            <button onclick="addTask()">Add Task</button>
+  <!-- Ambient Glow Orbs -->
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- Real 3D Sculpted Brain Background -->
+  <canvas id="real-brain-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="glass-nav">
+    <a href="#home" class="logo"><i class="fas fa-brain"></i> ASLAM<span>.A</span></a>
+    
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#experience" onclick="closeMobileMenu()">Experience</a></li>
+      <li><a href="#projects" onclick="closeMobileMenu()">Projects</a></li>
+      <li><a href="#skills" onclick="closeMobileMenu()">Skills</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+
+    <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-grid">
+      <!-- Left Info -->
+      <div class="hero-content">
+        <a href="https://iitm.humanbrain.in/" target="_blank" class="status-pill">
+          <span class="pulse-dot"></span> Software Engineer @ Sudha Gopalakrishnan Brain Centre, IIT Madras <i class="fas fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <h1 class="hero-name">Aslam A</h1>
+        <h2 class="hero-role">Full Stack Developer &amp; Software Engineer</h2>
+
+        <!-- Automatic Live Letter Typing -->
+        <div class="typewriter-bar">
+          <span class="type-prefix">&gt;</span>
+          <span id="typewriter-text"></span><span class="type-cursor"></span>
         </div>
 
-        <h2>My Tasks</h2>
-        <ul id="taskList"></ul>
+        <p class="hero-desc">
+          Dedicated <strong>Full Stack Developer &amp; Software Engineer</strong> contributing at <strong>Sudha Gopalakrishnan Brain Centre, IIT Madras</strong> on OpenAtlas, C-Stroke, and 2D Stroke platforms using React.js, Angular, Python, Django, and MERN Stack.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">
+            <i class="fas fa-rocket"></i> Explore Projects
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <i class="fab fa-whatsapp"></i> Message on WhatsApp
+          </a>
+        </div>
+
+        <div class="social-bar">
+          <a href="https://github.com/aslamaslam143/" target="_blank" class="github-pill">
+            <i class="fab fa-github"></i> github.com/aslamaslam143
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Round Photo Showcase (Full Coat-Suit Visible + Dark Theme Matched) -->
+      <div class="avatar-showcase">
+        <div class="round-profile-wrapper">
+          <div class="round-neon-ring">
+            <div class="round-photo-backdrop">
+              <!-- Save your photo as 'aslam-photo.jpg' in the same folder -->
+              <img id="profile-photo" src="aslam-photo.jpg?v=2" alt="Aslam A - Full Stack Developer & Software Engineer" />
+            </div>
+          </div>
+
+          <div class="profile-badge-info">
+            <h3>ASLAM A</h3>
+            <div class="role-pills">
+              <span>Full Stack Developer</span>
+              <span>Software Engineer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="container reveal">
+    <div class="section-header">
+      <span class="section-subtitle">// Work  Experience</span>
+      <h2 class="section-title">Software Engineering <span>Experience</span></h2>
     </div>
 
-    <script src="script.js"></script>
+    <div class="neo-card tilt-card">
+      <div class="exp-header">
+        <div>
+          <h3>Software Engineer &amp; Full Stack Developer</h3>
+          <a href="https://iitm.humanbrain.in/" target="_blank" class="exp-org-link">
+            Sudha Gopalakrishnan Brain Centre, IIT Madras <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+        <span class="exp-date">Jul 2026 – Dec 2026 | Chennai, India</span>
+      </div>
+      <ul class="exp-list">
+        <li><strong>OpenAtlas Platform (<a href="https://openatlas.humanbrain.in/" target="_blank" class="inline-link">openatlas.humanbrain.in</a>):</strong> Contributing to brain atlas development using <b>React.js, Angular, Python, and Django</b> for interactive visualization components and annotation workflows.</li>
+        <li><strong>C-Stroke &amp; 2D Stroke Projects:</strong> Developing responsive frontend modules, interactive visualization tools, and UI improvements across stroke research applications.</li>
+        <li><strong>Full Stack API Integration:</strong> Integrating frontend components with <b>Django backend APIs</b>, debugging application issues, and improving functionality across modules.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container reveal">
+    <div class="section-header">
+      <span class="section-subtitle">// Featured Builds</span>
+      <h2 class="section-title">Full Stack <span>Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card neo-card tilt-card">
+        <div class="project-banner">
+          <img src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/05/combined_grid1-ezgif.com-optimize-1.gif" alt="OpenAtlas 3D Brain & Stroke Visualization" />
+        </div>
+        <div class="project-body">
+          <div class="card-tag">IIT Madras Brain Centre</div>
+          <h3>OpenAtlas, C-Stroke &amp; 2D Stroke</h3>
+          <p>
+            Interactive brain atlas visualization components and medical annotation workflows engineered for high-resolution neuroimaging &amp; stroke analysis.
+          </p>
+          <div class="tech-tags">
+            <span>React.js</span><span>Angular</span><span>Python</span><span>Django</span>
+          </div>
+          <a href="https://openatlas.humanbrain.in/" target="_blank" class="project-link">
+            Visit OpenAtlas Live <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card neo-card tilt-card">
+        <div class="project-banner">
+          <img src="https://images.pexels.com/photos/30530412/pexels-photo-30530412/free-photo-of-ai-interface-on-laptop-screen-in-dark-mode.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Real-Time Chat & Video Call App" />
+        </div>
+        <div class="project-body">
+          <div class="card-tag">Real-Time Architecture</div>
+          <h3>Real-Time Chat &amp; Video Call App</h3>
+          <p>
+            Low-latency one-to-one video calling and messaging platform with <b>95% connection stability</b>, 20+ Express middleware-secured endpoints, and multi-theme UI (+30% session duration).
+          </p>
+          <div class="tech-tags">
+            <span>MERN Stack</span><span>WebRTC</span><span>Socket.io</span><span>Express</span>
+          </div>
+          <a href="https://roshan-chat-app.onrender.com/signup" target="_blank" rel="noopener noreferrer" class="project-link">
+            Visit Chat App Live <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card neo-card tilt-card">
+        <div class="project-banner">
+          <img src="https://cdn.dribbble.com/userupload/47322172/file/2ce02f4293783fc3fe3e714d36c4f96f.png?resize=800x0" alt="QUICKAI Content Generator" />
+        </div>
+        <div class="project-body">
+          <div class="card-tag">Generative AI Platform</div>
+          <h3>QUICKAI – AI Content Generator</h3>
+          <p>
+            AI-powered full stack platform built with Google Gemini API featuring blog/content creation, AI resume review, and background/object image removal.
+          </p>
+          <div class="tech-tags">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Gemini API</span>
+          </div>
+          <a href="https://roshan-quickai.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+            Visit QUICKAI Live <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="container reveal">
+    <div class="section-header">
+      <span class="section-subtitle">// Technical Arsenal</span>
+      <h2 class="section-title">Skills &amp; <span>Technologies</span></h2>
+    </div>
+
+    <div class="skills-categories">
+      <div class="neo-card tilt-card">
+        <div class="skill-cat-title"><i class="fas fa-terminal"></i> Programming Languages</div>
+        <div class="skill-pills-grid">
+          <div class="skill-chip"><i class="devicon-python-plain colored"></i> Python</div>
+          <div class="skill-chip"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
+          <div class="skill-chip"><i class="devicon-java-plain colored"></i> Java</div>
+          <div class="skill-chip"><i class="devicon-c-plain colored"></i> C</div>
+          <div class="skill-chip"><i class="fas fa-database"></i> SQL</div>
+        </div>
+      </div>
+
+      <div class="neo-card tilt-card">
+        <div class="skill-cat-title"><i class="fas fa-layer-group"></i> Frameworks &amp; Libraries</div>
+        <div class="skill-pills-grid">
+          <div class="skill-chip"><i class="devicon-react-original colored"></i> React.js</div>
+          <div class="skill-chip"><i class="devicon-angularjs-plain colored"></i> Angular</div>
+          <div class="skill-chip"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
+          <div class="skill-chip"><i class="devicon-express-original"></i> Express.js</div>
+          <div class="skill-chip"><i class="devicon-nextjs-original"></i> Next.js</div>
+          <div class="skill-chip"><i class="devicon-django-plain"></i> Django</div>
+          <div class="skill-chip"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</div>
+          <div class="skill-chip"><i class="devicon-jquery-plain colored"></i> jQuery</div>
+        </div>
+      </div>
+
+      <div class="neo-card tilt-card">
+        <div class="skill-cat-title"><i class="fas fa-server"></i> Databases &amp; Cloud</div>
+        <div class="skill-pills-grid">
+          <div class="skill-chip"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</div>
+          <div class="skill-chip"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+          <div class="skill-chip"><i class="devicon-mongodb-plain colored"></i> MongoDB</div>
+          <div class="skill-chip"><i class="devicon-sqlite-plain colored"></i> SQLite3</div>
+          <div class="skill-chip"><i class="devicon-docker-plain colored"></i> Docker</div>
+          <div class="skill-chip"><i class="devicon-googlecloud-plain colored"></i> GCP</div>
+        </div>
+      </div>
+
+      <div class="neo-card tilt-card">
+        <div class="skill-cat-title"><i class="fas fa-wand-magic-sparkles"></i> Dev &amp; AI Tools</div>
+        <div class="skill-pills-grid">
+          <div class="skill-chip"><i class="devicon-vscode-plain colored"></i> VS Code</div>
+          <div class="skill-chip"><i class="devicon-git-plain colored"></i> Git</div>
+          <div class="skill-chip"><i class="fas fa-paper-plane"></i> Postman</div>
+          <div class="skill-chip"><i class="fas fa-robot"></i> Claude AI</div>
+          <div class="skill-chip"><i class="fas fa-terminal"></i> Cursor AI</div>
+          <div class="skill-chip"><i class="fas fa-bolt"></i> Vercel v0</div>
+          <div class="skill-chip"><i class="fas fa-heart"></i> Lovable AI</div>
+          <div class="skill-chip"><i class="fas fa-sparkles"></i> Gemini API</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="container reveal">
+    <div class="edu-grid">
+      <div class="edu-card neo-card tilt-card">
+        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+        <p><strong>B.E. Computer Science and Engineering</strong> (CGPA: 8.24)</p>
+        <span class="muted-sub">Annai Mira College of Engineering and Technology (2022 – 2026)</span>
+        <hr>
+        <p><strong>Higher Secondary (12th):</strong> 73% — NKM Higher Secondary School</p>
+        <p><strong>SSLC (10th):</strong> 87% — Don Bosco High School</p>
+      </div>
+      <div class="edu-card neo-card tilt-card">
+        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+        <ul class="cert-list">
+          <li><i class="fas fa-check-circle"></i> Full Stack Development – Udemy</li>
+          <li><i class="fas fa-check-circle"></i> MERN Stack Development – Besant Technologies</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct WhatsApp Contact Form -->
+  <section id="contact" class="container reveal">
+    <div class="section-header">
+      <span class="section-subtitle">// Direct Connect</span>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="neo-card contact-info-box">
+        <h3>Let's Build Something Extraordinary</h3>
+        <p>
+          Fill out the form to send me a direct message on WhatsApp, or reach out via phone/email anytime.
+        </p>
+
+        <div class="direct-detail">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <span>WHATSAPP / PHONE</span>
+            <a href="https://wa.me/919600335272" target="_blank">+91 96003 35272</a>
+          </div>
+        </div>
+
+        <div class="direct-detail">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <span>EMAIL ADDRESS</span>
+            <a href="mailto:aslamaslama503@gmail.com">aslamaslama503@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="direct-detail">
+          <i class="fab fa-github"></i>
+          <div>
+            <span>GITHUB PROFILE</span>
+            <a href="https://github.com/aslamaslam143/" target="_blank">github.com/aslamaslam143</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="neo-card">
+        <form class="wa-form" onsubmit="sendToWhatsApp(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sender-name">Your Name *</label>
+              <input type="text" id="sender-name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email *</label>
+              <input type="email" id="sender-email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-subject">Subject / Role *</label>
+            <input type="text" id="sender-subject" placeholder="e.g., Full Stack Developer Opportunity" required />
+          </div>
+
+          <div class="form-group">
+            <label for="sender-message">Message *</label>
+            <textarea id="sender-message" rows="4" placeholder="Hi Aslam, I saw your portfolio and would like to connect..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Send Message via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Aslam A | Full Stack Developer &amp; Software Engineer</p>
+  </footer>
+
+  <!-- Three.js CDN & Custom JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
